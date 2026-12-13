@@ -109,12 +109,29 @@ npm run build
 
 ---
 
-## 10. Aturan Pull Request
+## 10. Aturan Branch & Pull Request
+
+### Struktur Branch QA
+
+```text
+main
+└── qa/test-automation
+    ├── qa/alvis-tests
+    ├── qa/risa-tests
+    ├── qa/imelda-tests
+    └── qa/nisfa-tests
+```
+
+### Alur Kerja Pull Request
 
 1. Branch integrasi QA adalah **`qa/test-automation`**.
-2. Anggota tim membuat branch kerja masing-masing dari `qa/test-automation` (misalnya `qa/tc-03-05-risa`, `qa/tc-06-08-imelda`, `qa/tc-09-11-nisfa`).
-3. Setelah test case selesai dan lolos `npm run test:run`, `npm run lint`, dan `npm run build` secara lokal, ajukan **Pull Request** dengan base **`qa/test-automation`** (bukan langsung ke `main`).
-4. Maintainer akan mereview PR dan memastikan seluruh check GitHub Actions (`ARTORA QA`) berstatus hijau sebelum di-merge.
+2. Setiap anggota tim membuat **1 branch kerja** langsung dari `qa/test-automation` dan mengerjakan seluruh test case bagiannya di branch tersebut (tidak perlu membuat branch terpisah per test case):
+   - Alvis: `qa/alvis-tests` (TC-01, TC-02)
+   - Risa: `qa/risa-tests` (TC-03, TC-04, TC-05)
+   - Imelda: `qa/imelda-tests` (TC-06, TC-07, TC-08)
+   - Nisfa: `qa/nisfa-tests` (TC-09, TC-10, TC-11)
+3. Setelah seluruh test case selesai dan lolos `npm run test:run`, `npm run lint`, dan `npm run build` secara lokal, ajukan **Pull Request** dengan base **`qa/test-automation`** (bukan langsung ke `main`).
+4. Maintainer akan mereview PR dan memastikan seluruh check GitHub Actions (`ARTORA QA`) berstatus hijau sebelum di-merge ke `qa/test-automation`.
 
 ---
 
