@@ -10,12 +10,12 @@ This repository contains the complete application on the `main` branch: all feat
 
 ## Team
 
-| Member | Role | Responsibility |
+| Member | Role |
 | --- | --- | --- |
-| Alvis | Maintainer + Developer | Homepage, routing, testing infrastructure, CI, PR review & integration |
-| Risa | Developer | Artwork Explorer |
-| Imelda | Developer | Artist Explorer |
-| Nisfa | Developer | Artwork Detail |
+| Alvis | Maintainer + Developer | 
+| Risa | Developer |
+| Imelda | Developer |
+| Nisfa | Developer |
 
 ## Features & Routes
 
